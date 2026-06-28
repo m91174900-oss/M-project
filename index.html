@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أوتوما Hub | المنصة المتكاملة لإدارة الأعمال</title>
+    <!-- Bootstrap 5 RTL -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/text/bootstrap.rtl.min.css">
+    <!-- Google Font: Cairo -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <!-- القائمة الجانبية الثابتة والاحترافية -->
+        <aside class="sidebar-wrapper">
+            <div class="sidebar-brand">
+                <div class="brand-icon"><i class="bi bi-rocket-takeoff-fill"></i></div>
+                <span>أُوتُومَا <small class="brand-badge">PRO</small></span>
+            </div>
+            <nav class="sidebar-menu">
+                <button class="menu-item active" onclick="switchPage('main-dashboard')">
+                    <i class="bi bi-grid-1x2-fill"></i> لوحة الأداء العامة
+                </button>
+                <button class="menu-item" onclick="switchPage('tasks-app')">
+                    <i class="bi bi-kanban-fill"></i> مصفوفة المهام (Tasks)
+                </button>
+                <button class="menu-item" onclick="switchPage('finance-app')">
+                    <i class="bi bi-wallet2"></i> المحفظة الرقمية والمالية
+                </button>
+            </nav>
+            <div class="sidebar-footer">
+                <div class="user-avatar-box">
+                    <div class="avatar-placeholder"><i class="bi bi-person-workspace"></i></div>
+                    <div class="user-info">
+                        <span class="user-name">منى مصطفى</span>
+                        <span class="user-role">مطور واجهات</span>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- المحتوى الديناميكي المتغير -->
+        <main class="main-content-wrapper">
+            
+            <!-- ================= الصفحة الأولى: لوحة الأداء العامة ================= -->
+            <section id="main-dashboard" class="app-page active-page">
+                <div class="page-header">
+                    <h1>مرحباً بكِ في أوتوما</h1>
+                    <p class="text-secondary">نظرة عامة على إنتاجية وميزانية مؤسستك اليوم.</p>
+                </div>
+
+                <!-- كروت الإحصائيات مع العدادات المتحركة -->
+                <div class="row g-4 mb-4">
+                    <div class="col-md-4">
+                        <div class="premium-stat-card card-purple">
+                            <div class="stat-content">
+                                <h6>إنتاجية المهام الحالية</h6>
+                                <h2><span class="animated-counter" data-target="92">0</span>%</h2>
+                                <p class="mb-0 fs-7 text-white-50"><i class="bi bi-arrow-up-short"></i> +5% عن الأسبوع الماضي</p>
+                            </div>
+                            <div class="stat-icon"><i class="bi bi-pie-chart-fill"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="premium-stat-card card-blue">
+                            <div class="stat-content">
+                                <h6>رأس المال الرقمي (Crypto)</h6>
+                                <h2>$<span class="animated-counter" data-target="14250">0</span></h2>
+                                <p class="mb-0 fs-7 text-white-50"><i class="bi bi-currency-bitcoin"></i> متصل بالمحفظة الحية</p>
+                            </div>
+                            <div class="stat-icon"><i class="bi bi-currency-exchange"></i></div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="premium-stat-card card-green">
+                            <div class="stat-content">
+                                <h6>المهام المكتملة بنجاح</h6>
+                                <h2><span class="animated-counter" data-target="348">0</span> مهمة</h2>
+                                <p class="mb-0 fs-7 text-white-50"><i class="bi bi-shield-check"></i> كفاءة تشغيلية ممتازة</p>
+                            </div>
+                            <div class="stat-icon"><i class="bi bi-check-all"></i></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- جدول الحركات البرمجية التفاعلي -->
+                <div class="custom-card-wrapper">
+                    <div class="card-header-custom">
+                        <h5><i class="bi bi-lightning-charge me-2 text-warning"></i> أحدث الأنشطة البرمجية والعمليات</h5>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="table custom-premium-table mb-0">
+                            <thead>
+                                <tr>
+                                    <th>العملية / المهمة</th>
+                                    <th>النظام التابع</th>
+                                    <th>التاريخ والوقت</th>
+                                    <th>مؤشر الحالة</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>تحديث عقود لوحة التحكم الذكية</td>
+                                    <td><span class="badge bg-indigo-subtle text-indigo px-3">المهام</span></td>
+                                    <td>اليوم، 11:30 ص</td>
+                                    <td><span class="status-indicator status-success">مكتملة</span></td>
+                                }
+                                <tr>
+                                    <td>تحويل أرباح وتعديل ملف جافا سكريبت</td>
+                                    <td><span class="badge bg-purple-subtle text-purple px-3">المحفظة</span></td>
+                                    <td>أمس، 04:15 م</td>
+                                    <td><span class="status-indicator status-success">مكتملة</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= الصفحة الثانية: نظام إدارة المهام (Task Matrix) ================= -->
+            <section id="tasks-app" class="app-page">
+                <div class="page-header d-flex justify-content-between align-items-center flex-wrap gap-3">
+                    <div>
+                        <h1>مصفوفة إدارة المهام المتطورة</h1>
+                        <p class="text-secondary">نظم مهام مشروعك البرمجي بكروت متطورة ملونة.</p>
+                    </div>
+                    <button class="btn btn-primary-custom" data-bs-toggle="modal" data-bs-target="#addTaskModal">
+                        <i class="bi bi-plus-circle-fill me-2"></i> إضافة مهمة جديدة
+                    </button>
+                </div>
+
+                <!-- واجهة كروت بوتستراب متطورة ومقسمة -->
+                <div class="row g-4">
+                    <!-- عمود المهام قيد التنفيذ -->
+                    <div class="col-lg-6">
+                        <div class="task-column-wrapper">
+                            <h5 class="column-title title-blue"><i class="bi bi-collection-play-fill me-2"></i> مهام قيد التطوير والعمل</h5>
+                            <div class="task-cards-grid" id="pendingTasksContainer">
+                                
+                                <div class="task-premium-card border-left-blue">
+                                    <div class="task-card-icon text-blue"><i class="bi bi-code-slash"></i></div>
+                                    <div class="task-card-body">
+                                        <h5>بناء الأنيميشن الخاص بالعدادات</h5>
+                                        <p>تطوير كود العداد المتحرك للأرقام باستخدام الجافا سكريبت النقية بدون مكتبات خارجية لتسريع الموقع.</p>
+                                        <div class="task-footer">
+                                            <span class="badge bg-light text-dark border"><i class="bi bi-clock me-1"></i> أولوية عالية</span>
+                                            <button class="btn btn-sm btn-outline-success" onclick="moveTaskToComplete(this)">تحديد كمكتملة <i class="bi bi-arrow-left-short"></i></button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- عمود المهام المكتملة -->
+                    <div class="col-lg-6">
+                        <div class="task-column-wrapper">
+                            <h5 class="column-title title-green"><i class="bi bi-check-circle-fill me-2"></i> مهام تم تسليمها واكتمالها</h5>
+                            <div class="task-cards-grid" id="completedTasksContainer">
+                                
+                                <div class="task-premium-card border-left-green">
+                                    <div class="task-card-icon text-green"><i class="bi bi-check-all"></i></div>
+                                    <div class="task-card-body">
+                                        <h5>تطوير وتدشين محفظة العملات الرقمية</h5>
+                                        <p>تم إنهاء تعديل وتطوير الـ Dashboard ومحاذاة الأيقونات لتكون ملونة وعلى اليسار بشكل جذاب ومريح.</p>
+                                        <div class="task-footer">
+                                            <span class="badge bg-success-subtle text-success"><i class="bi bi-check-circle me-1"></i> تم المراجعة</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ================= الصفحة الثالثة: المحفظة الرقمية (Finance & Crypto) ================= -->
+            <section id="finance-app" class="app-page">
+                <div class="page-header">
+                    <h1>المحفظة الرقمية وحساب رأس المال</h1>
+                    <p class="text-secondary">مراقبة حية للأصول الرقمية والتحويلات المالية الفورية الخاصة بالمشاريع.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- كرت تفاعلي يمثل بطاقة فيزا/محفظة برمجية فاخرة -->
+                    <div class="col-lg-5">
+                        <div class="crypto-wallet-card">
+                            <div class="wallet-top">
+                                <span class="wallet-brand"><i class="bi bi-cpu"></i> AUTOMA CRYPTO</span>
+                                <i class="bi bi-wifi fs-4 text-white-50"></i>
+                            </div>
+                            <div class="wallet-balance mt-4">
+                                <span class="text-white-50 fs-7">الرصيد المتاح الحقيقي</span>
+                                <h2 class="fw-bold mt-1" id="liveWalletBalance">$14,250.00</h2>
+                            </div>
+                            <div class="wallet-bottom mt-4">
+                                <div>
+                                    <span class="text-white-50 d-block fs-8">صاحب المحفظة</span>
+                                    <span class="fw-semibold">Mona Mostafa</span>
+                                </div>
+                                <div class="crypto-icons-row">
+                                    <i class="bi bi-currency-bitcoin text-warning fs-3"></i>
+                                    <i class="bi bi-coin text-info fs-3"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- نظام تحويل الأموال السريع التفاعلي -->
+                    <div class="col-lg-7">
+                        <div class="custom-card-wrapper p-4">
+                            <h5 class="fw-bold mb-3"><i class="bi bi-arrow-left-right text-primary me-2"></i> إرسال دفعة مالية سريعة</h5>
+                            <form id="cryptoTransferForm" onsubmit="handleCryptoTransfer(event)">
+                                <div class="mb-3">
+                                    <label class="form-label fs-7 fw-semibold">عنوان محفظة المستلم (الـ Address)</label>
+                                    <input type="text" class="form-control premium-input" placeholder="مثال: 0x71C...3a9" required>
+                                </div>
+                                <div class="row g-3 mb-3">
+                                    <div class="col-6">
+                                        <label class="form-label fs-7 fw-semibold">العملة</label>
+                                        <select class="form-select premium-input">
+                                            <option value="USDT">USDT (تثبيت رقمي)</option>
+                                            <option value="BTC">Bitcoin (BTC)</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-6">
+                                        <label class="form-label fs-7 fw-semibold">المبلغ المطلوب تحويله ($)</label>
+                                        <input type="number" class="form-control premium-input" id="transferAmount" placeholder="0.00" required min="1">
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom w-100 py-2.5">تأفيذ عملية التحويل فوراً</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- النافذة المنبثقة لإضافة مهمة جديدة (Bootstrap Modal) -->
+    <div class="modal fade" id="addTaskModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow">
+                <div class="modal-header bg-dark text-white rounded-top-4 py-3">
+                    <h5 class="modal-title fw-bold">إضافة مهمة برمجية جديدة</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form id="newTaskForm" onsubmit="handleAddTaskSubmit(event)">
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">عنوان العمل والمهمة</label>
+                            <input type="text" class="form-control" id="taskTitleInput" placeholder="اكتبي عنوان واضح للوظيفة" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label fw-semibold">الوصف البرمجي التفصيلي</label>
+                            <textarea class="form-control" id="taskDescInput" rows="3" placeholder="اشرحي تفاصيل التنفيذ..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom w-100 py-2.5 fw-bold">إدراج في قائمة التطوير</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>س
